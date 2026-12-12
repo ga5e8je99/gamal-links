@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>جمال أحمد — Gamal Ahmed | كل الروابط</title>
+<meta name="description" content="Full-Stack Web Developer. Every profile and project in one place: LinkedIn, GitHub, Wuzzuf, Mostaql, Contra, Braintrust, and the work itself." />
+<meta property="og:title" content="Gamal Ahmed — Full-Stack Web Developer" />
+<meta property="og:description" content="Every profile and project in one place." />
+<meta property="og:type" content="website" />
+<meta name="theme-color" content="#070a09" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2300baa7'/%3E%3Ctext x='32' y='43' font-family='monospace' font-size='28' font-weight='700' text-anchor='middle' fill='%23071010'%3EGA%3C/text%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --bg:#070a09;
+    --panel:#0c1211;
+    --panel-hi:#101817;
+    --line:rgba(255,255,255,.08);
+    --line-hi:rgba(0,186,167,.45);
+    --ink:#eef2f1;
+    --muted:#8b9a97;
+    --accent:#00baa7;
+    --accent-soft:rgba(0,186,167,.12);
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Inter","IBM Plex Sans Arabic",system-ui,-apple-system,"Segoe UI",sans-serif;
+    -webkit-font-smoothing:antialiased;
+    line-height:1.55;
+    min-height:100dvh;
+    padding:0 18px 44px;
+  }
+  html[dir="rtl"] body{font-family:"IBM Plex Sans Arabic","Inter",system-ui,sans-serif}
+  body::before{
+    content:"";
+    position:fixed;
+    inset:-20% -20% auto -20%;
+    height:70vh;
+    background:radial-gradient(60% 60% at 50% 0%, rgba(0,186,167,.16), transparent 70%);
+    pointer-events:none;
+    z-index:0;
+  }
+  .wrap{position:relative;z-index:1;max-width:600px;margin:0 auto}
+  a{color:inherit;text-decoration:none}
+
+  .top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 0 6px}
+  .mark{
+    width:40px;height:40px;border-radius:12px;
+    display:grid;place-items:center;
+    font-family:"JetBrains Mono",monospace;font-size:14px;font-weight:600;letter-spacing:.5px;
+    color:#04100e;background:var(--accent);
+  }
+  .lang{
+    display:inline-flex;align-items:center;gap:2px;
+    border:1px solid var(--line);border-radius:999px;padding:3px;
+    background:rgba(255,255,255,.02);
+  }
+  .lang button{
+    appearance:none;border:0;background:transparent;color:var(--muted);
+    font:inherit;font-size:13px;padding:6px 14px;border-radius:999px;cursor:pointer;
+  }
+  .lang button[aria-pressed="true"]{background:var(--accent-soft);color:var(--accent)}
+
+  header.hero{padding:26px 0 8px}
+  .status{
+    display:inline-flex;align-items:center;gap:8px;
+    font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.12em;
+    text-transform:uppercase;color:var(--muted);margin-bottom:14px;
+  }
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft)}
+  h1{font-size:34px;line-height:1.15;margin:0 0 8px;letter-spacing:-.02em;font-weight:600}
+  .role{color:var(--accent);font-size:15px;font-weight:500;margin:0 0 10px}
+  .stack{color:var(--muted);font-size:11.5px;letter-spacing:.06em;margin:0 0 10px;opacity:.85}
+  html[dir="rtl"] .stack{text-align:right}
+  .lede{color:var(--muted);font-size:15px;margin:0;max-width:46ch}
+
+  section{margin-top:34px}
+  .eyebrow{
+    display:flex;align-items:center;gap:10px;
+    font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.16em;
+    text-transform:uppercase;color:var(--muted);margin:0 0 14px;
+  }
+  .eyebrow::after{content:"";flex:1;height:1px;background:var(--line)}
+
+  .list{display:flex;flex-direction:column;gap:10px}
+  .card{
+    display:flex;align-items:center;gap:14px;
+    background:var(--panel);border:1px solid var(--line);border-radius:16px;
+    padding:14px 16px;
+    transition:border-color .18s ease,background .18s ease,transform .18s ease;
+  }
+  .card:hover,.card:focus-visible{border-color:var(--line-hi);background:var(--panel-hi);transform:translateY(-1px);outline:none}
+  .glyph{
+    flex:0 0 40px;width:40px;height:40px;border-radius:11px;
+    display:grid;place-items:center;
+    background:rgba(255,255,255,.04);border:1px solid var(--line);
+    font-family:"JetBrains Mono",monospace;font-size:13px;font-weight:600;color:var(--ink);
+  }
+  .card:hover .glyph{color:var(--accent);border-color:var(--line-hi)}
+  .meta{min-width:0;flex:1}
+  .name{font-size:15px;font-weight:500;margin:0 0 2px;display:flex;align-items:center;gap:8px}
+  .sub{font-size:13px;color:var(--muted);margin:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .arrow{color:var(--muted);font-size:15px;flex:0 0 auto;transition:transform .18s ease,color .18s ease}
+  html[dir="rtl"] .arrow{transform:scaleX(-1)}
+  .card:hover .arrow{color:var(--accent);transform:translateX(2px)}
+  html[dir="rtl"] .card:hover .arrow{transform:scaleX(-1) translateX(2px)}
+
+  footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:12px;display:flex;flex-wrap:wrap;gap:6px 14px;justify-content:space-between}
+  footer a{color:var(--muted);border-bottom:1px solid transparent}
+  footer a:hover{color:var(--accent);border-color:var(--line-hi)}
+  .mono{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.08em}
+
+  @media (max-width:380px){
+    h1{font-size:29px}
+    .card{padding:13px 14px;gap:12px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="top">
+    <div class="mark" aria-hidden="true">GA</div>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" id="btn-ar" aria-pressed="true" data-set="ar">العربية</button>
+      <button type="button" id="btn-en" aria-pressed="false" data-set="en">English</button>
+    </div>
+  </div>
+
+  <header class="hero">
+    <div class="status">
+      <span class="dot" aria-hidden="true"></span>
+      <span data-en="Available for work" data-ar="متاح للعمل">متاح للعمل</span>
+      <span aria-hidden="true">·</span>
+      <span data-en="Cairo, Egypt" data-ar="القاهرة، مصر">القاهرة، مصر</span>
+    </div>
+    <h1 data-en="Gamal Ahmed" data-ar="جمال أحمد">جمال أحمد</h1>
+    <p class="role" data-en="Full-Stack Web Developer" data-ar="مطوّر ويب متكامل">مطوّر ويب متكامل</p>
+    <p class="stack mono" dir="ltr">React · Next.js · Node · PostgreSQL</p>
+    <p class="lede"
+       data-en="Every place I'm on, and the work itself, in one link."
+       data-ar="كل حساباتي، والشغل نفسه، في لينك واحد.">
+      كل حساباتي، والشغل نفسه، في لينك واحد.
+    </p>
+  </header>
+
+  <section>
+    <p class="eyebrow"><span>01</span><span data-en="Profiles" data-ar="الحسابات">الحسابات</span></p>
+    <div class="list">
+
+      <a class="card" href="https://www.linkedin.com/in/gamal-ahmed--/" target="_blank" rel="noopener">
+        <span class="glyph" aria-hidden="true">in</span>
+        <span class="meta">
+          <span class="name">LinkedIn</span>
+          <span class="sub" data-en="Full-stack engineer profile" data-ar="الملف المهني الكامل">الملف المهني الكامل</span>
+        </span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+
+      <a class="card" href="https://github.com/ga5e8je99" target="_blank" rel="noopener">
+        <span class="glyph" aria-hidden="true">GH</span>
+        <span class="meta">
+          <span class="name">GitHub</span>
+          <span class="sub" data-en="Code for every project" data-ar="كود كل المشاريع">كود كل المشاريع</span>
+        </span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+
+      <a class="card" href="https://wuzzuf.net/me/gamal-ahmed-b73ec36481" target="_blank" rel="noopener">
+        <span class="glyph" aria-hidden="true">W</span>
+        <span class="meta">
+          <span class="name" data-en="Wuzzuf" data-ar="وظف">وظف</span>
+          <span class="sub" data-en="CV and applications in Egypt" data-ar="السيرة والتقديم في مصر">السيرة والتقديم في مصر</span>
+        </span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+
+      <a class="card" href="https://mostaql.com/u/gamalahmed2026" target="_blank" rel="noopener">
+        <span class="glyph" aria-hidden="true">M</span>
+        <span class="meta">
+          <span class="name" data-en="Mostaql" data-ar="مستقل">مستقل</span>
+          <span class="sub" data-en="Arabic freelance profile" data-ar="ملف العمل الحر بالعربي">ملف العمل الحر بالعربي</span>
+        </span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+
+      <a class="card" href="https://contra.com/gamal_ahmed_y91v79sq" target="_blank" rel="noopener">
+        <span class="glyph" aria-hidden="true">C</span>
+        <span class="meta">
+          <span class="name">Contra</span>
+          <span class="sub" data-en="Freelance profile and work" data-ar="ملف العمل الحر والأعمال">ملف العمل الحر والأعمال</span>
+        </span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+
+      <a class="card" href="https://app.usebraintrust.com/profile" target="_blank" rel="noopener">
+        <span class="glyph" aria-hidden="true">B</span>
+        <span class="meta">
+          <span class="name">Braintrust</span>
+          <span class="sub" data-en="Talent profile (sign-in to view)" data-ar="ملف المواهب (بعد تسجيل الدخول)">ملف المواهب (بعد تسجيل الدخول)</span>
+        </span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+
+    </div>
+  </section>
+
+  <section>
+    <p class="eyebrow"><span>02</span><span data-en="The work" data-ar="الأعمال">الأعمال</span></p>
+    <div class="list">
+
+      <a class="card" href="https://gamal-iota.vercel.app" target="_blank" rel="noopener">
+        <span class="glyph" aria-hidden="true">GA</span>
+        <span class="meta">
+          <span class="name" data-en="Portfolio" data-ar="البورتفوليو">البورتفوليو</span>
+          <span class="sub" data-en="The full story, six projects" data-ar="الحكاية كاملة، ستة مشاريع">الحكاية كاملة، ستة مشاريع</span>
+        </span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+
+      <a class="card" href="https://cgc-erp-eta.vercel.app" target="_blank" rel="noopener">
+        <span class="glyph" aria-hidden="true">ERP</span>
+        <span class="meta">
+          <span class="name" data-en="Masar ERP — CGC demo" data-ar="مسار ERP — ديمو CGC">معصار ERP — ديمو CGC</span>
+          <span class="sub" data-en="Accounting, inventory, HR, payroll" data-ar="حسابات ومخزون وموارد بشرية ورواتب">حسابات ومخزون وموارد بشرية ورواتب</span>
+        </span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+
+      <a class="card" href="https://nabd-fitness-khaki.vercel.app" target="_blank" rel="noopener">
+        <span class="glyph" aria-hidden="true">N</span>
+        <span class="meta">
+          <span class="name" data-en="Nabd — fitness demo" data-ar="نبض — ديمو لياقة">نبض — ديمو لياقة</span>
+          <span class="sub" data-en="Training, nutrition, chronic care" data-ar="تمارين وتغذية ومتابعة الأمراض المزمنة">تمارين وتغذية ومتابعة الأمراض المزمنة</span>
+        </span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+
+    </div>
+  </section>
+
+  <footer>
+    <span class="mono">© 2026 <span data-en="Gamal Ahmed" data-ar="جمال أحمد">جمال أحمد</span></span>
+    <a href="https://gamal-iota.vercel.app" target="_blank" rel="noopener" data-en="Portfolio ↗" data-ar="البورتفوليو ↗">البورتفوليو ↗</a>
+  </footer>
+
+</div>
+
+<script>
+(function(){
+  var root = document.documentElement;
+  var btns = document.querySelectorAll('.lang button');
+  var nodes = document.querySelectorAll('[data-en][data-ar]');
+  var titles = {
+    ar: "جمال أحمد — Gamal Ahmed | كل الروابط",
+    en: "Gamal Ahmed — Full-Stack Web Developer | Links"
+  };
+
+  function apply(lang){
+    var rtl = lang === 'ar';
+    root.setAttribute('lang', lang);
+    root.setAttribute('dir', rtl ? 'rtl' : 'ltr');
+    document.title = titles[lang] || titles.ar;
+    nodes.forEach(function(n){ n.textContent = n.getAttribute('data-' + lang); });
+    btns.forEach(function(b){
+      b.setAttribute('aria-pressed', String(b.getAttribute('data-set') === lang));
+    });
+    try { localStorage.setItem('ga-links-lang', lang); } catch(e){}
+  }
+
+  btns.forEach(function(b){
+    b.addEventListener('click', function(){ apply(b.getAttribute('data-set')); });
+  });
+
+  var qs = new URLSearchParams(location.search).get('lang');
+  var saved = null;
+  try { saved = localStorage.getItem('ga-links-lang'); } catch(e){}
+  apply(qs === 'en' || qs === 'ar' ? qs : (saved || 'ar'));
+})();
+</script>
+</body>
+</html>
